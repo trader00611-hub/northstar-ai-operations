@@ -1,0 +1,4 @@
+html { min-width: 360px; min-height: 100%; background: #f7f8fb; }
+body { min-width: 360px; min-height: 100vh; }
+#root { min-height: 100vh; }
+::selection { color: #39305f; background: #e4ddff; }
